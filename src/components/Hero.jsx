@@ -52,7 +52,7 @@ function Hero() {
 
         <div className="social-links">
           <a
-            href="https://github.com/Anjali123386"
+            href="https://github.com/eswar0711"
             target="_blank"
             rel="noreferrer"
             title="GitHub"
@@ -61,7 +61,7 @@ function Hero() {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/thulluru-divyanjali-27407b37a"
+            href="https://www.linkedin.com/in/talamanchi-eswar"
             target="_blank"
             rel="noreferrer"
             title="LinkedIn"
